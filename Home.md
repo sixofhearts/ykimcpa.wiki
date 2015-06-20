@@ -12,6 +12,18 @@ Tools
 -----
 * Trello, for task management and communication.
 
+
 Documents
 ---------
 * Product Specifications
+
+
+Notes
+-----
+* We want to host this directly on GitHub pages.
+* The domain name `ykimcpa.com` should be pointing to GitHub pages.
+* There will be a main page with the route `/` with a main call to action of requesting a free consultation.
+* The homepage should have "about" information and testimonials.
+* The landing pages should also have testimonials.
+* All pages should be mobile friendly.
+* There will be many unlinked pages to optimize for certain keywords, which will then have call to action of "Request a Free Consultation"
