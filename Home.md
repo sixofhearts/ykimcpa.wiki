@@ -5,7 +5,7 @@ Welcome to the wiki for Young Kim Accounting Solutions. This page will be used m
 
 Goals and Expectations
 ----------------------
-TBD
+This project should be completed by **July 31, 2015**.
 
 
 Tools
