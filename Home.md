@@ -10,7 +10,7 @@ TBD
 
 Tools
 -----
-* Trello, for task management and communication.
+* [[Trello|https://trello.com/b/5AQlZVmG/young-kim-accounting-solutions-website]], for task management and communication.
 
 
 Documents
